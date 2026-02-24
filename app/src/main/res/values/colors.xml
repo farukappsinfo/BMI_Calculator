@@ -1,0 +1,16 @@
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    
+    <!-- আপনার দেওয়া নতুন কালারগুলো -->
+    <color name="primary_turquoise">#00BCD4</color>
+    <color name="accent_yellow">#FFC107</color>
+    <color name="bg_soft_slate">#F5F5F5</color>
+    <color name="text_dark">#212121</color>
+
+    <!-- স্ট্যাটাস কালার (আগের মতো রাখা হলো বা চাইলে পরিবর্তন করা যায়) -->
+    <color name="status_underweight">#F44336</color>
+    <color name="status_normal">#4CAF50</color>
+    <color name="status_overweight">#FF9800</color>
+    <color name="status_obese">#D32F2F</color>
+</resources>
